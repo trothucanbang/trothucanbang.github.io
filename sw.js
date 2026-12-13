@@ -2,9 +2,9 @@
    - Trang (index.html): lấy bản mới qua mạng trước, mất mạng thì dùng bản đã lưu.
    - File âm thanh: lưu lại sau lần nghe đầu, lần sau phát được cả khi mất mạng (hỗ trợ Range cho Safari).
    - Bài cứu hộ và tiếng hướng dẫn thở được tải sẵn ngay khi cài. */
-const V='cb-v2';
+const V='cb-v3';
 const CORE=['./','manifest.json','icon-192.png','icon-512.png','apple-touch-icon.png'];
-const PRE=['voice/b-hoang.mp3','voice/n-hoang.mp3','voice/b-dem.mp3','voice/n-dem.mp3'].concat([0,1,2,3,4,5,6,7,8,9].map(i=>'voice/s/br-'+i+'.mp3'));
+const PRE=['voice/b-cuu-hoang.mp3','voice/n-cuu-hoang.mp3','voice/b-cuu-dem.mp3','voice/n-cuu-dem.mp3'].concat([0,1,2,3,4,5,6,7,8,9].map(i=>'voice/s/br-'+i+'.mp3'));
 const PAGE='cb-page',AUD='cb-audio',ETC='cb-etc';
 self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil((async()=>{
   const c=await caches.open(PAGE);await c.addAll(CORE).catch(()=>{});
